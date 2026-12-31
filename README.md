@@ -1,50 +1,54 @@
-# Welcome to your Expo app 👋
+# AS Dating App
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+## Overview
 
-## Get started
+An Expo (React Native) project intended to become a dating app. At present it is the default Expo Router template with its Welcome and Explore tabs. No dating features (accounts, profiles, matching, chat) are implemented.
 
-1. Install dependencies
+## Technology stack
 
-   ```bash
-   npm install
-   ```
+- Expo SDK 54 and Expo Router
+- React Native 0.81, React 19
+- TypeScript
 
-2. Start the app
+## Project structure
 
-   ```bash
-   npx expo start
-   ```
-
-In the output, you'll find options to open the app in a
-
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
+```text
+app/              screens: (tabs)/index, (tabs)/explore, modal
+components/       template UI components
+constants/        theme
+hooks/            colour scheme hooks
+assets/           images
+scripts/          reset-project.js (from the template)
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+## Installation
 
-## Learn more
+Needs Node.js 20.19 or later.
 
-To learn more about developing your project with Expo, look at the following resources:
+```bash
+git clone https://github.com/Ru-04/AS-Dating-App.git
+cd AS-Dating-App
+npm install
+```
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+## Running
 
-## Join the community
+```bash
+npx expo start
+```
 
-Join our community of developers creating universal apps.
+Scan the QR code with Expo Go, or press `a` (Android), `i` (iOS) or `w` (web).
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+`npm run reset-project` swaps the template screens for a blank starting point.
+
+## Testing
+
+There are no tests. `npx tsc --noEmit` passes and an Android bundle exports, which only shows that the starting point is sound.
+
+## Limitations and next steps
+
+The next step is to replace the template screens with the first real features. The repository does not yet contain a feature plan or design.
+
+## Author
+
+GitHub: https://github.com/Ru-04
